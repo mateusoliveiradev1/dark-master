@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-22",
+  "date": "2026-11-29",
   "lang": "pt",
   "seeds": [
     {
       "seed": "AI failure documentary",
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "depth": 4,
       "suggestions": [
         "ai failure documentary bbc",
@@ -17,7 +17,7 @@
     },
     {
       "seed": "animal attack documentary",
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "depth": 14,
       "suggestions": [
         "animal attack documentary",
@@ -40,11 +40,10 @@
     },
     {
       "seed": "archaeology mystery documentary",
-      "date": "2026-11-22",
-      "depth": 8,
+      "date": "2026-11-29",
+      "depth": 7,
       "suggestions": [
         "archaeology mystery documentary bbc",
-        "archeologie",
         "archaeology mystery documentary movies",
         "archaeology mystery documentary netflix",
         "archaeology mystery documentary online",
@@ -52,12 +51,12 @@
         "archaeology mystery documentary shows",
         "archaeology mystery documentary youtube"
       ],
-      "trends_direction": "BAIXA",
+      "trends_direction": "ALTA",
       "rising": []
     },
     {
       "seed": "aviation disaster documentary",
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "depth": 9,
       "suggestions": [
         "aviation disaster documentary",
@@ -75,19 +74,19 @@
     },
     {
       "seed": "cold case documentary",
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "depth": 23,
       "suggestions": [
         "cold case documentary",
         "cold case documentary full episodes",
         "cold case documentary uk",
         "cold case solved documentary",
-        "cold case files documentary",
         "cold case investigation documentary",
+        "cold case files documentary",
         "cold case murders documentary",
         "cold case crime documentary",
-        "old cold case documentary",
         "cold case hammarskjöld documentary",
+        "old cold case documentary",
         "cold case crime documentary real stories",
         "leslie cold case documentary",
         "cold case serial killer documentary",
@@ -109,7 +108,7 @@
     },
     {
       "seed": "corporate collapse documentary",
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "depth": 6,
       "suggestions": [
         "corporate collapse documentary",
@@ -124,7 +123,7 @@
     },
     {
       "seed": "crypto scam documentary",
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "depth": 6,
       "suggestions": [
         "crypto scam documentary bbc",
@@ -139,23 +138,24 @@
     },
     {
       "seed": "cult documentary",
-      "date": "2026-11-22",
-      "depth": 67,
+      "date": "2026-11-29",
+      "depth": 66,
       "suggestions": [
         "cult documentary",
         "cult documentary trailer",
-        "cult documentaries",
         "cult documentary netflix",
         "cult documentary full",
         "cult documentary philippines",
         "cult documentary 2024",
+        "cult documentary japan",
         "cult documentary podcast",
+        "cult documentary no ads",
         "cult documentary 2026",
         "refugio cult documentary",
         "cult leaders documentary",
         "cargo cult documentary",
         "the cult documentary band",
-        "manson cult documentary",
+        "cult documentary australia",
         "australian cult documentary",
         "aum cult documentary",
         "documentary about cult",
@@ -170,8 +170,7 @@
         "nature boy cult exposed documentary",
         "love has won cult documentary full movie",
         "cult family documentary",
-        "cult of mother god documentary",
-        "hbo cult documentary"
+        "cult of mother god documentary"
       ],
       "trends_direction": "ALTA",
       "rising": [
@@ -182,7 +181,7 @@
     },
     {
       "seed": "cybercrime documentary",
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "depth": 10,
       "suggestions": [
         "cybercrime documentary",
@@ -201,7 +200,7 @@
     },
     {
       "seed": "deep sea mystery documentary",
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "depth": 9,
       "suggestions": [
         "deep sea mystery documentary",
@@ -219,7 +218,7 @@
     },
     {
       "seed": "dictatorship documentary",
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "depth": 21,
       "suggestions": [
         "dictatorship documentary",
@@ -249,7 +248,7 @@
     },
     {
       "seed": "forensic toxicology documentary",
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "depth": 6,
       "suggestions": [
         "forensic toxicology documentary bbc",
@@ -264,9 +263,10 @@
     },
     {
       "seed": "forgotten war documentary",
-      "date": "2026-11-22",
-      "depth": 19,
+      "date": "2026-11-29",
+      "depth": 20,
       "suggestions": [
+        "the forgotten war documentary",
         "forgotten war documentary bbc",
         "forgotten war documentary download",
         "forgotten war documentary episodes",
@@ -292,39 +292,39 @@
     },
     {
       "seed": "fraud documentary",
-      "date": "2026-11-22",
-      "depth": 41,
+      "date": "2026-11-29",
+      "depth": 40,
       "suggestions": [
         "fraud documentary",
+        "fraud documentary 2016",
         "fraud documentary uk",
         "fraud documentary 2025",
         "fraud documentary 2026",
         "fraud documentary south africa",
-        "fraud documentary 2016",
+        "fraud documentary hindi",
         "art fraud documentary",
         "fruitcake fraud documentary",
         "major fraud documentary",
         "fyre fraud documentary",
-        "love fraud documentary",
+        "wine fraud documentary",
+        "financial fraud documentary",
         "corporate fraud documentary",
-        "crypto fraud documentary",
-        "credit card fraud documentary",
         "accounting fraud documentary",
         "bank fraud documentary",
         "benefit fraud documentary",
+        "crypto fraud documentary",
         "fraud cases documentary",
         "fraud crime documentary",
-        "check fraud documentary",
         "cyber fraud documentary",
-        "financial fraud documentary",
+        "check fraud documentary",
+        "card fraud documentary",
         "food fraud documentary",
         "finance fraud documentary",
-        "fraud documentary hindi",
+        "insurance fraud documentary",
         "fraud investigation documentary",
         "financial fraud investigation documentary",
-        "insurance fraud documentary",
         "jewellery fraud documentary",
-        "medical fraud documentary"
+        "love fraud documentary"
       ],
       "trends_direction": "ALTA",
       "rising": [
@@ -333,7 +333,7 @@
     },
     {
       "seed": "heist documentary",
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "depth": 61,
       "suggestions": [
         "heist documentary",
@@ -343,21 +343,20 @@
         "heist documentary south africa",
         "heist documentary netflix",
         "heist documentary usa",
+        "heist documentary trailer",
         "heist documentary 2026",
         "lufthansa heist documentary",
         "art heist documentary",
         "louvre heist documentary",
         "hatton garden heist documentary",
         "money heist documentary",
-        "bangladesh heist documentary",
         "american heist documentary",
         "heists",
-        "best heist documentary",
+        "bangladesh heist documentary",
         "brenda heist documentary",
+        "best heist documentary",
         "brazil heist documentary",
         "british heist documentary",
-        "bank heist documentary uk",
-        "big heist documentary",
         "bloemfontein heist documentary",
         "bank heist documentary",
         "bitcoin heist documentary",
@@ -365,14 +364,15 @@
         "casino heist documentary",
         "crime heist documentary",
         "cit heist documentary",
-        "cyber heist documentary"
+        "cyber heist documentary",
+        "cash heist documentary"
       ],
       "trends_direction": "ALTA",
       "rising": []
     },
     {
       "seed": "history of pandemics documentary",
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "depth": 4,
       "suggestions": [
         "history of pandemics documentary bbc",
@@ -385,7 +385,7 @@
     },
     {
       "seed": "hoax documentary",
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "depth": 0,
       "suggestions": [],
       "trends_direction": "ALTA",
@@ -393,9 +393,10 @@
     },
     {
       "seed": "industrial disaster documentary",
-      "date": "2026-11-22",
-      "depth": 5,
+      "date": "2026-11-29",
+      "depth": 6,
       "suggestions": [
+        "industrial disaster documentary",
         "industrial disaster documentary bbc",
         "industrial disaster documentary netflix",
         "industrial disaster documentary online",
@@ -407,7 +408,7 @@
     },
     {
       "seed": "lost civilization documentary",
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "depth": 10,
       "suggestions": [
         "lost civilization documentary",
@@ -426,7 +427,7 @@
     },
     {
       "seed": "medical mystery documentary",
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "depth": 9,
       "suggestions": [
         "medical mystery documentary",
@@ -446,34 +447,9 @@
   "alerts": [
     {
       "type": "TREND_UP",
-      "seed": "cold case documentary",
-      "detail": "1 queries em alta novas",
-      "examples": [
-        "mississippi cold case documentary"
-      ]
-    },
-    {
-      "type": "TREND_UP",
-      "seed": "cult documentary",
-      "detail": "2 queries em alta novas",
-      "examples": [
-        "the cult of nature boy documentary",
-        "kirtland cult killings documentary"
-      ]
-    },
-    {
-      "type": "TREND_UP",
-      "seed": "cult documentary",
+      "seed": "archaeology mystery documentary",
       "detail": "trajetoria virou ALTA no YouTube 12m",
       "examples": []
-    },
-    {
-      "type": "TREND_UP",
-      "seed": "fraud documentary",
-      "detail": "1 queries em alta novas",
-      "examples": [
-        "fraud documentary 2016"
-      ]
     }
   ]
 }
