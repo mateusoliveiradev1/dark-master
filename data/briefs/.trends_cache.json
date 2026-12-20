@@ -10,141 +10,159 @@
     }
   },
   "animal attack documentary": {
-    "ts": "2026-12-06T16:43:51.984165+00:00",
+    "ts": "2026-12-20T13:58:25.633759+00:00",
     "result": {
       "term": "animal attack documentary",
-      "avg_recent": 27.5,
+      "avg_recent": 73.25,
       "avg_prior": 0.0,
       "direction": "ALTA",
       "rising": []
     }
   },
   "crypto scam documentary": {
-    "ts": "2026-12-06T16:44:09.930636+00:00",
+    "ts": "2026-12-20T13:58:39.670339+00:00",
     "result": {
       "term": "crypto scam documentary",
-      "avg_recent": 38.25,
-      "avg_prior": 8.166666666666666,
+      "avg_recent": 17.5,
+      "avg_prior": 8.333333333333334,
       "direction": "ALTA",
       "rising": []
     }
   },
   "cult documentary": {
-    "ts": "2026-12-06T16:44:13.802913+00:00",
+    "ts": "2026-12-20T13:58:42.729422+00:00",
     "result": {
       "term": "cult documentary",
-      "avg_recent": 62.5,
-      "avg_prior": 56.083333333333336,
+      "avg_recent": 66.25,
+      "avg_prior": 57.666666666666664,
       "direction": "ALTA",
       "rising": [
         {
           "query": "the cult of nature boy documentary",
-          "value": 162550
+          "value": 157200
         },
         {
           "query": "kirtland cult killings documentary",
-          "value": 25750
+          "value": 28050
+        },
+        {
+          "query": "waco texas cult massacre documentary",
+          "value": 21400
         }
       ]
     }
   },
   "cybercrime documentary": {
-    "ts": "2026-12-06T16:44:17.523946+00:00",
+    "ts": "2026-12-20T13:58:45.860209+00:00",
     "result": {
       "term": "cybercrime documentary",
-      "avg_recent": 18.25,
+      "avg_recent": 26.75,
       "avg_prior": 8.333333333333334,
       "direction": "ALTA",
       "rising": []
     }
   },
   "deep sea mystery documentary": {
-    "ts": "2026-12-06T16:44:21.485477+00:00",
+    "ts": "2026-12-20T13:58:48.802283+00:00",
     "result": {
       "term": "deep sea mystery documentary",
-      "avg_recent": 8.75,
-      "avg_prior": 5.333333333333333,
+      "avg_recent": 10.5,
+      "avg_prior": 5.666666666666667,
       "direction": "ALTA",
       "rising": []
     }
   },
   "dictatorship documentary": {
-    "ts": "2026-12-06T16:44:25.196361+00:00",
+    "ts": "2026-12-20T13:58:51.648389+00:00",
     "result": {
       "term": "dictatorship documentary",
-      "avg_recent": 10.75,
-      "avg_prior": 8.333333333333334,
+      "avg_recent": 43.75,
+      "avg_prior": 0.0,
       "direction": "ALTA",
       "rising": []
     }
   },
   "forgotten war documentary": {
-    "ts": "2026-12-06T16:44:32.525154+00:00",
+    "ts": "2026-12-20T13:58:57.169978+00:00",
     "result": {
       "term": "forgotten war documentary",
-      "avg_recent": 43.5,
-      "avg_prior": 6.666666666666667,
-      "direction": "ALTA",
+      "avg_recent": 15.0,
+      "avg_prior": 21.833333333333332,
+      "direction": "BAIXA",
       "rising": []
     }
   },
   "fraud documentary": {
-    "ts": "2026-12-06T16:44:36.842790+00:00",
+    "ts": "2026-12-20T13:59:00.805707+00:00",
     "result": {
       "term": "fraud documentary",
-      "avg_recent": 70.25,
-      "avg_prior": 50.916666666666664,
+      "avg_recent": 83.25,
+      "avg_prior": 57.0,
       "direction": "ALTA",
-      "rising": []
+      "rising": [
+        {
+          "query": "business documentary",
+          "value": 70
+        }
+      ]
     }
   },
   "heist documentary": {
-    "ts": "2026-12-06T16:44:41.006306+00:00",
+    "ts": "2026-12-20T13:59:04.255016+00:00",
     "result": {
       "term": "heist documentary",
-      "avg_recent": 71.75,
-      "avg_prior": 52.916666666666664,
+      "avg_recent": 90.75,
+      "avg_prior": 61.333333333333336,
       "direction": "ALTA",
-      "rising": []
+      "rising": [
+        {
+          "query": "holy heist documentary",
+          "value": 16100
+        },
+        {
+          "query": "art heist documentary",
+          "value": 60
+        }
+      ]
     }
   },
   "hoax documentary": {
-    "ts": "2026-12-06T16:46:20.775232+00:00",
+    "ts": "2026-12-20T13:59:09.525607+00:00",
     "result": {
       "term": "hoax documentary",
-      "avg_recent": 19.75,
+      "avg_recent": 48.75,
       "avg_prior": 0.0,
       "direction": "ALTA",
       "rising": []
     }
   },
   "industrial disaster documentary": {
-    "ts": "2026-12-06T16:46:24.567991+00:00",
+    "ts": "2026-12-20T13:59:12.503336+00:00",
     "result": {
       "term": "industrial disaster documentary",
-      "avg_recent": 16.5,
-      "avg_prior": 8.333333333333334,
+      "avg_recent": 40.0,
+      "avg_prior": 16.0,
       "direction": "ALTA",
       "rising": []
     }
   },
   "lost civilization documentary": {
-    "ts": "2026-12-06T16:46:28.349306+00:00",
+    "ts": "2026-12-20T13:59:15.619449+00:00",
     "result": {
       "term": "lost civilization documentary",
-      "avg_recent": 45.0,
-      "avg_prior": 20.75,
-      "direction": "ALTA",
+      "avg_recent": 22.5,
+      "avg_prior": 32.583333333333336,
+      "direction": "BAIXA",
       "rising": []
     }
   },
   "medical mystery documentary": {
-    "ts": "2026-12-06T16:45:22.809794+00:00",
+    "ts": "2026-12-20T13:59:18.420023+00:00",
     "result": {
       "term": "medical mystery documentary",
-      "avg_recent": 15.0,
-      "avg_prior": 14.333333333333334,
-      "direction": "ESTAVEL",
+      "avg_recent": 49.5,
+      "avg_prior": 0.0,
+      "direction": "ALTA",
       "rising": []
     }
   },
@@ -159,31 +177,31 @@
     }
   },
   "aviation disaster documentary": {
-    "ts": "2026-12-06T16:43:58.366993+00:00",
+    "ts": "2026-12-20T13:58:30.629281+00:00",
     "result": {
       "term": "aviation disaster documentary",
-      "avg_recent": 10.75,
-      "avg_prior": 12.083333333333334,
-      "direction": "BAIXA",
+      "avg_recent": 16.0,
+      "avg_prior": 15.75,
+      "direction": "ESTAVEL",
       "rising": []
     }
   },
   "cold case documentary": {
-    "ts": "2026-12-06T16:44:02.398091+00:00",
+    "ts": "2026-12-20T13:58:33.866375+00:00",
     "result": {
       "term": "cold case documentary",
-      "avg_recent": 62.5,
-      "avg_prior": 47.583333333333336,
+      "avg_recent": 64.75,
+      "avg_prior": 56.75,
       "direction": "ALTA",
       "rising": []
     }
   },
   "corporate collapse documentary": {
-    "ts": "2026-12-06T16:44:06.307652+00:00",
+    "ts": "2026-12-20T13:58:36.722063+00:00",
     "result": {
       "term": "corporate collapse documentary",
-      "avg_recent": 14.75,
-      "avg_prior": 25.416666666666668,
+      "avg_recent": 7.25,
+      "avg_prior": 12.916666666666666,
       "direction": "BAIXA",
       "rising": []
     }
