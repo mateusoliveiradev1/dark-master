@@ -1,6 +1,6 @@
 {
   "AI failure documentary": {
-    "ts": "2026-12-06T16:43:48.437517+00:00",
+    "ts": "2026-12-27T14:58:34.678960+00:00",
     "result": {
       "term": "AI failure documentary",
       "avg_recent": 25.0,
@@ -167,10 +167,10 @@
     }
   },
   "archaeology mystery documentary": {
-    "ts": "2026-12-13T23:22:43.370662+00:00",
+    "ts": "2026-12-27T14:58:39.240329+00:00",
     "result": {
       "term": "archaeology mystery documentary",
-      "avg_recent": 2.5,
+      "avg_recent": 2.75,
       "avg_prior": 0.0,
       "direction": "ALTA",
       "rising": []

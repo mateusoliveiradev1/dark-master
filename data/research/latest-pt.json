@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-27",
   "lang": "pt",
   "seeds": [
     {
       "seed": "AI failure documentary",
-      "date": "2026-12-20",
+      "date": "2026-12-27",
       "depth": 4,
       "suggestions": [
         "ai failure documentary bbc",
@@ -12,13 +12,13 @@
         "ai failure documentary online",
         "ai failure documentary youtube"
       ],
-      "trends_direction": "sem dados",
+      "trends_direction": "ALTA",
       "rising": []
     },
     {
       "seed": "animal attack documentary",
-      "date": "2026-12-20",
-      "depth": 13,
+      "date": "2026-12-27",
+      "depth": 14,
       "suggestions": [
         "animal attack documentary",
         "animal attack human documentary",
@@ -32,6 +32,7 @@
         "animal planet hindi documentary lion attack",
         "animal attack documentary netflix",
         "animal attack documentary online",
+        "animal planet documentario",
         "animal attack documentary youtube"
       ],
       "trends_direction": "ALTA",
@@ -39,11 +40,10 @@
     },
     {
       "seed": "archaeology mystery documentary",
-      "date": "2026-12-20",
-      "depth": 8,
+      "date": "2026-12-27",
+      "depth": 7,
       "suggestions": [
         "archaeology mystery documentary bbc",
-        "archeologie",
         "archaeology mystery documentary movies",
         "archaeology mystery documentary netflix",
         "archaeology mystery documentary online",
@@ -56,17 +56,16 @@
     },
     {
       "seed": "aviation disaster documentary",
-      "date": "2026-12-20",
-      "depth": 10,
+      "date": "2026-12-27",
+      "depth": 9,
       "suggestions": [
         "aviation disaster documentary",
         "aviation disaster documentary bbc",
         "mayday desastres aereos lockerbie",
-        "voo 191 american airlines avioes e musicas",
         "mayday air disaster",
-        "national geographic air crash investigation",
         "aviation disaster documentary netflix",
         "aviation disaster documentary online",
+        "aviones catastrofes aereas",
         "aviation disaster documentary series",
         "aviation disaster documentary youtube"
       ],
@@ -75,8 +74,8 @@
     },
     {
       "seed": "cold case documentary",
-      "date": "2026-12-20",
-      "depth": 25,
+      "date": "2026-12-27",
+      "depth": 24,
       "suggestions": [
         "cold case documentary",
         "cold case documentary full episodes",
@@ -86,35 +85,33 @@
         "cold case murders documentary",
         "cold case hammarskjöld documentary",
         "cold case crime documentary",
-        "old cold case documentary",
         "cold case crime documentary real stories",
+        "old cold case documentary",
         "leslie cold case documentary",
         "cold case serial killer documentary",
         "cold case murders solved documentary",
         "cold case files documentary",
         "cold case 1x01",
-        "cold case capítulos completos",
         "cold case documentary bbc",
         "crime documentary cold case solved",
+        "cold case capítulos completos",
         "cold case curiosidades",
         "#coldcase",
         "cold case documentary netflix",
         "cold case documentary tv",
-        "cold case 1x15",
         "cold case documentary youtube",
-        "cold case 2x09"
+        "cold case 1x15"
       ],
       "trends_direction": "ALTA",
       "rising": []
     },
     {
       "seed": "corporate collapse documentary",
-      "date": "2026-12-20",
-      "depth": 7,
+      "date": "2026-12-27",
+      "depth": 6,
       "suggestions": [
         "corporate collapse documentary",
         "corporate collapse documentary bbc",
-        "corporation documentario",
         "corporate collapse documentary netflix",
         "corporate collapse documentary online",
         "corporate collapse documentary trailer",
@@ -125,7 +122,7 @@
     },
     {
       "seed": "crypto scam documentary",
-      "date": "2026-12-20",
+      "date": "2026-12-27",
       "depth": 7,
       "suggestions": [
         "crypto scam documentary",
@@ -141,7 +138,7 @@
     },
     {
       "seed": "cult documentary",
-      "date": "2026-12-20",
+      "date": "2026-12-27",
       "depth": 65,
       "suggestions": [
         "cult documentary",
@@ -151,29 +148,29 @@
         "cult documentary philippines",
         "cult documentary vice",
         "cult documentary japan",
-        "cult documentary anthill",
         "cult documentary podcast",
-        "cult documentary reaction",
+        "cult documentary anthill",
         "cult documentary 2026",
         "refugio cult documentary",
         "cult leaders documentary",
+        "the cult documentary band",
         "cargo cult documentary",
         "australian cult documentary",
         "aum cult documentary",
         "documentary about cult",
         "best cult documentary",
-        "the cult documentary band",
         "cult of nature boy documentary",
         "cult of nature boy documentary hulu",
         "cult of baal documentary",
         "cult crime documentary",
-        "cult true crime documentary",
         "christian cult documentary",
         "dangerous cult documentary",
         "cult escape documentary",
         "love has won cult documentary full movie",
+        "love has won cult documentary full episode",
         "cult family documentary",
-        "cult of mother god documentary"
+        "cult of mother god documentary",
+        "hbo cult documentary"
       ],
       "trends_direction": "ALTA",
       "rising": [
@@ -184,14 +181,15 @@
     },
     {
       "seed": "cybercrime documentary",
-      "date": "2026-12-20",
-      "depth": 10,
+      "date": "2026-12-27",
+      "depth": 11,
       "suggestions": [
         "cybercrime documentary",
         "cybercrime documentary philippines",
-        "cybercrimes",
+        "cybercrime investigation documentary",
         "cybercrime documentary bbc",
         "cybercriminalité",
+        "cybercrimes",
         "cybercrime",
         "cybercrime documentary netflix",
         "cybercrime documentary online",
@@ -203,7 +201,7 @@
     },
     {
       "seed": "deep sea mystery documentary",
-      "date": "2026-12-20",
+      "date": "2026-12-27",
       "depth": 9,
       "suggestions": [
         "deep sea mystery documentary",
@@ -221,7 +219,7 @@
     },
     {
       "seed": "dictatorship documentary",
-      "date": "2026-12-20",
+      "date": "2026-12-27",
       "depth": 20,
       "suggestions": [
         "dictatorship documentary",
@@ -232,8 +230,8 @@
         "chile dictatorship documentary",
         "portugal dictatorship documentary",
         "syria dictatorship documentary",
-        "venezuela dictatorship documentary",
         "iran dictatorship documentary",
+        "venezuela dictatorship documentary",
         "franco dictatorship documentary",
         "ditadores documentario",
         "ditadura documentario",
@@ -250,7 +248,7 @@
     },
     {
       "seed": "forensic toxicology documentary",
-      "date": "2026-12-20",
+      "date": "2026-12-27",
       "depth": 6,
       "suggestions": [
         "forensic toxicology documentary bbc",
@@ -265,15 +263,15 @@
     },
     {
       "seed": "forgotten war documentary",
-      "date": "2026-12-20",
-      "depth": 21,
+      "date": "2026-12-27",
+      "depth": 20,
       "suggestions": [
         "the forgotten war documentary",
-        "forgotten war",
         "forgotten war documentary bbc",
         "forgotten war documentary download",
         "forgotten war documentary episodes",
         "forgotten war documentary english",
+        "forgotten war",
         "forgotten war documentary history",
         "forgotten war documentary imdb",
         "forgotten war documentary list",
@@ -285,7 +283,6 @@
         "forgotten war documentary questions",
         "forgotten war documentary review",
         "forgotten war documentary reddit",
-        "documentary war",
         "forgotten war documentary wiki",
         "forgotten war documentary youtube",
         "dokument historyczny"
@@ -295,8 +292,8 @@
     },
     {
       "seed": "fraud documentary",
-      "date": "2026-12-20",
-      "depth": 49,
+      "date": "2026-12-27",
+      "depth": 46,
       "suggestions": [
         "fraud documentary",
         "fraud documentary 2016",
@@ -307,11 +304,11 @@
         "fraud documentary hindi",
         "art fraud documentary",
         "fruitcake fraud documentary",
+        "major fraud documentary",
         "fyre fraud documentary",
         "corporate fraud documentary",
         "financial fraud documentary",
         "crypto fraud documentary",
-        "wine fraud documentary",
         "accounting fraud documentary",
         "business fraud documentary",
         "bank fraud documentary",
@@ -336,39 +333,39 @@
     },
     {
       "seed": "heist documentary",
-      "date": "2026-12-20",
-      "depth": 64,
+      "date": "2026-12-27",
+      "depth": 61,
       "suggestions": [
         "heist documentary",
         "heist documentary 2025",
-        "heist documentary uk",
         "heist documentary hindi",
+        "heist documentary uk",
         "heist documentary south africa",
         "heist documentary netflix",
         "heist documentary usa",
         "bank heist documentary",
         "lufthansa heist documentary",
         "art heist documentary",
+        "crypto heist documentary",
         "louvre heist documentary",
         "diamond heist documentary",
         "biggest heist documentary",
-        "bank heist documentary uk",
         "american heist documentary",
         "heists",
+        "bank heist documentary uk",
         "bangladesh heist documentary",
         "brenda heist documentary",
         "best heist documentary",
         "brazil heist documentary",
         "british heist documentary",
         "bitcoin heist documentary",
+        "big heist documentary",
         "bloemfontein heist documentary",
         "binance heist documentary",
         "heist crime documentary",
-        "crypto heist documentary",
         "casino heist documentary",
         "cit heist documentary",
-        "cash heist documentary",
-        "cyber heist documentary"
+        "cash heist documentary"
       ],
       "trends_direction": "ALTA",
       "rising": [
@@ -378,7 +375,7 @@
     },
     {
       "seed": "history of pandemics documentary",
-      "date": "2026-12-20",
+      "date": "2026-12-27",
       "depth": 4,
       "suggestions": [
         "history of pandemics documentary bbc",
@@ -391,7 +388,7 @@
     },
     {
       "seed": "hoax documentary",
-      "date": "2026-12-20",
+      "date": "2026-12-27",
       "depth": 0,
       "suggestions": [],
       "trends_direction": "ALTA",
@@ -399,7 +396,7 @@
     },
     {
       "seed": "industrial disaster documentary",
-      "date": "2026-12-20",
+      "date": "2026-12-27",
       "depth": 6,
       "suggestions": [
         "industrial disaster documentary",
@@ -414,13 +411,12 @@
     },
     {
       "seed": "lost civilization documentary",
-      "date": "2026-12-20",
-      "depth": 11,
+      "date": "2026-12-27",
+      "depth": 10,
       "suggestions": [
         "lost civilization documentary",
         "lost civilization documentary bbc",
         "lost civilizations",
-        "lost civilization",
         "lost civilization documentary netflix",
         "lost civilization documentary online",
         "lost civilization documentary pbs",
@@ -434,19 +430,19 @@
     },
     {
       "seed": "medical mystery documentary",
-      "date": "2026-12-20",
+      "date": "2026-12-27",
       "depth": 12,
       "suggestions": [
         "medical mystery documentary",
         "medical mystery documentary bbc",
         "medical detective",
-        "medical detectives hörspiel",
-        "medical detectives legendado",
         "medical mystery documentary movies",
         "medical mystery documentary netflix",
         "medical mystery documentary online",
         "medical mystery documentary series",
         "medical mystery documentary shows",
+        "medical detectives hörspiel",
+        "medical detectives legendado",
         "medical mysteries",
         "medical mystery documentary youtube"
       ],
@@ -457,32 +453,7 @@
   "alerts": [
     {
       "type": "TREND_UP",
-      "seed": "cult documentary",
-      "detail": "1 queries em alta novas",
-      "examples": [
-        "waco texas cult massacre documentary"
-      ]
-    },
-    {
-      "type": "TREND_UP",
-      "seed": "fraud documentary",
-      "detail": "1 queries em alta novas",
-      "examples": [
-        "business documentary"
-      ]
-    },
-    {
-      "type": "TREND_UP",
-      "seed": "heist documentary",
-      "detail": "2 queries em alta novas",
-      "examples": [
-        "holy heist documentary",
-        "art heist documentary"
-      ]
-    },
-    {
-      "type": "TREND_UP",
-      "seed": "medical mystery documentary",
+      "seed": "AI failure documentary",
       "detail": "trajetoria virou ALTA no YouTube 12m",
       "examples": []
     }
